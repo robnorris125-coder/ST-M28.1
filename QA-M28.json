@@ -1,0 +1,14 @@
+{
+  "build": "ST-M28-candidate-launch",
+  "internal_asset_links": "PASS",
+  "adult_hero_copy": "PASS",
+  "performance_depth": "PASS",
+  "junior_pathway_depth": "PASS",
+  "private_rates_from_supplied_brief": "PASS",
+  "contact_business_email": "PASS",
+  "approved_warsash_asset": "PASS",
+  "base64_images_extracted": "PASS",
+  "subpages_present": "PASS",
+  "external_runtime_image_dependencies": "PASS",
+  "note": "Live GitHub Pages deployment not tested in this environment."
+}

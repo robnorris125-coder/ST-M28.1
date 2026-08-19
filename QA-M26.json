@@ -1,0 +1,11 @@
+{
+  "build": "ST-M26-review",
+  "base": "ST-M25-review",
+  "checks": {
+    "private_image_cover_rule_present": true,
+    "copyright_on_all_pages": true,
+    "no_broken_internal_links": true
+  },
+  "broken_internal_links": [],
+  "all_checks_passed": true
+}

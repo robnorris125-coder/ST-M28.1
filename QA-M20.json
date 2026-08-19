@@ -1,0 +1,14 @@
+{
+  "build": "ST-M20-review",
+  "final_build": false,
+  "protected_restore_point": "ST-M19-review",
+  "homepage_abshot_placeholder_copy_removed": true,
+  "junior_free_trial_moved_below_both_venues": true,
+  "adult_single_enquiry_below_venues": true,
+  "performance_placeholder_schedules_removed": true,
+  "performance_duplicate_schedule_removed": true,
+  "venues_structural_parity_improved": true,
+  "whatsapp_solid_green_standardised": true,
+  "sitewide_image_crop_qa_applied": true,
+  "missing_internal_links": []
+}

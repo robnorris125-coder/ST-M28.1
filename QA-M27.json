@@ -1,0 +1,7 @@
+{
+  "build": "ST-M27",
+  "private_coaching_image_fill": "PASS",
+  "black_bands_removed": "PASS",
+  "approved_image_retained": "PASS",
+  "other_content_unchanged_from_M26": "PASS"
+}

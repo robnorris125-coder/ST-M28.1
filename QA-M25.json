@@ -1,0 +1,16 @@
+{
+  "build": "ST-M25-review",
+  "base": "ST-M24-review",
+  "changes": {
+    "homepage_redundant_abshot_block_removed": true,
+    "venues_redundant_abshot_followup_removed": true
+  },
+  "checks": {
+    "homepage_old_abshot_text_absent": true,
+    "homepage_primary_explore_abshot_still_present": true,
+    "venues_redundant_copy_absent": true,
+    "venues_redundant_cta_absent": true,
+    "venues_primary_abshot_cta_still_present": true
+  },
+  "all_checks_passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "build": "ST-M23-review",
+  "base": "ST-M22-review",
+  "protected_restore_point": "ST-M19-review",
+  "checks": {
+    "junior_images_embedded": true,
+    "adult_images_embedded": true,
+    "junior_no_relative_programme_refs": true,
+    "adult_no_relative_programme_refs": true,
+    "programme_image_no_black_letterbox": true
+  },
+  "all_checks_passed": true
+}

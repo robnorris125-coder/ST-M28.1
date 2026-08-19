@@ -1,0 +1,24 @@
+{
+  "build": "ST-M21-QA-review",
+  "protected_restore_point": "ST-M19-review",
+  "base": "ST-M20-review",
+  "checks": {
+    "adult_programme_image_correct": true,
+    "junior_programme_image_correct": true,
+    "performance_placeholder_schedule_removed": true,
+    "junior_placeholder_schedule_removed": true,
+    "adult_placeholder_schedule_removed": true,
+    "venue_cards_warsash_abshot_present": true,
+    "homepage_venue_labels_present": true,
+    "whatsapp_green_css_present": true,
+    "footer_labels_corrected": true,
+    "no_internal_placeholder_copy": true,
+    "no_broken_internal_links": true,
+    "adult_has_enquiry": true,
+    "junior_has_enquiry": true,
+    "performance_has_enquiry": true
+  },
+  "internal_placeholder_hits": {},
+  "missing_internal_links": [],
+  "all_checks_passed": true
+}

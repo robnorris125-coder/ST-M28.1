@@ -1,0 +1,19 @@
+{
+  "build": "ST-M24-review",
+  "base": "ST-M23-review",
+  "checks": {
+    "homepage_abshot_body_inside_abshot_card": true,
+    "homepage_abshot_explore_inside_card": true,
+    "homepage_equal_venue_columns_css": true,
+    "venues_abshot_has_matching_body": true,
+    "venues_abshot_has_four_features": true,
+    "venues_abshot_booking_cta": true,
+    "contact_email_recipient_unchanged": true,
+    "contact_form_fields_named": true,
+    "contact_dynamic_mailto_includes_body": true,
+    "contact_reply_email_in_body": true,
+    "no_broken_internal_links": true
+  },
+  "broken_internal_links": [],
+  "all_checks_passed": true
+}

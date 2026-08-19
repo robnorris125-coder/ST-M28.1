@@ -1,0 +1,12 @@
+{
+  "build": "ST-M22-review",
+  "base": "ST-M21-QA-review",
+  "protected_restore_point": "ST-M19-review",
+  "junior_warsash_image": "junior-warsash.jpg",
+  "junior_abshot_image": "junior-abshot.jpg",
+  "adult_warsash_image": "adult-warsash.jpg",
+  "adult_abshot_image": "adult-abshot.jpg",
+  "unique_programme_images": true,
+  "layout_changed": false,
+  "other_changes": false
+}

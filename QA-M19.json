@@ -1,0 +1,13 @@
+{
+  "build": "ST-M19-review",
+  "final_build": false,
+  "base": "ST-M18-review",
+  "venue_image_sources_restored_from": "ST-M16-review",
+  "venue_titles": {
+    "Warsash Tennis Club": "one line, same class and font size",
+    "Abshot Country Club": "one line, same class and font size"
+  },
+  "coaching_crop_corrections_from_M18_preserved": true,
+  "approved_images_changed": false,
+  "image_quality_pass": "Uses highest available supplied/approved image source already in the build and avoids additional display degradation. No artificial upscaling."
+}
